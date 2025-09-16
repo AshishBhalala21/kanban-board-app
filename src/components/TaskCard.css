@@ -1,0 +1,120 @@
+.kanban-taskcard {
+    background: #fff;
+    margin: 12px 0;
+    padding: 14px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #b0bec5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 16px;
+    cursor: grab;
+    border: 1.5px solid #e3eaf2;
+    transition: box-shadow 0.2s, border 0.2s;
+}
+
+.kanban-taskcard-title {
+    font-weight: 500;
+    color: #374151;
+}
+
+.kanban-taskcard-btn {
+    margin-right: 4px;
+    background: #e3eaf2;
+    border: none;
+    border-radius: 50%;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 4px #b0bec5;
+}
+
+.kanban-taskcard-btn:hover {
+    background: #c7e0f4;
+    box-shadow: 0 2px 8px #b0bec5;
+}
+
+.kanban-taskcard-menu {
+    position: absolute;
+    top: 36px;
+    right: 0;
+    background: #fff;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px #b0bec5;
+    z-index: 1000;
+    min-width: 140px;
+    padding: 6px 0;
+    overflow: visible;
+}
+
+/* Submenu opens to the left for rightmost column */
+.kanban-taskcard-menu-sub {
+    position: absolute;
+    top: 0;
+    right: 100%;
+    left: auto;
+    min-width: 120px;
+    margin-right: 2px;
+    background: #fff;
+    border: 1px solid #e3eaf2;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px #b0bec5;
+    z-index: 1100;
+    padding: 6px 0;
+    overflow: hidden;
+}
+
+.kanban-taskcard-menu-item,
+.kanban-taskcard-submenu-item {
+    padding: 10px 20px;
+    cursor: pointer;
+    color: #374151;
+    font-size: 15px;
+    background: none;
+    border: none;
+    outline: none;
+    transition: background 0.18s, color 0.18s;
+    white-space: nowrap;
+    position: relative;
+    font-weight: 500;
+}
+
+.kanban-taskcard-menu-item:hover,
+.kanban-taskcard-submenu-item:hover {
+    background: #e3eaf2;
+    color: #1976d2;
+}
+
+.kanban-taskcard-menu-item:last-child {
+    border-top: 1px solid #e3eaf2;
+    color: #e53935;
+    font-weight: 600;
+}
+
+.kanban-taskcard-menu-item:last-child:hover {
+    background: #ffeaea;
+    color: #b71c1c;
+}
+
+.kanban-taskcard-menu-trigger-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.kanban-taskcard-menu-trigger {
+    font-weight: bold;
+    font-size: 18px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}

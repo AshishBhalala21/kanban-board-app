@@ -1,0 +1,46 @@
+.kanban-columns-row {
+  flex: 1;
+  display: flex;
+  width: 100vw;
+  height: 100%;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 0;
+}
+.kanban-column {
+  width: 33%;
+  max-width: 33%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: #f4f4f4;
+  padding: 20px 0;
+  border-radius: 12px;
+  min-height: 320px;
+  box-shadow: 0 1px 8px #b0bec5;
+  margin: 0;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.kanban-column.highlight {
+  background: #b3e5fc;
+  box-shadow: 0 0 0 3px #1976d2;
+}
+.kanban-column-title {
+  text-align: center;
+  color: #1976d2;
+  margin: 8px 0;
+}
+.kanban-column-tasks {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  min-height: 0;
+  max-height: 70vh;
+}
+
+.kanban-column-empty {
+  color: #aaa;
+  text-align: center;
+  margin-top: 40px;
+}

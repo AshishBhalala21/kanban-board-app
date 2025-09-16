@@ -1,0 +1,55 @@
+/* App container styles */
+.App {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(120deg, #f8fafc 0%, #e0e7ef 100%);
+  padding: 0;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+.kanban-board-wrapper {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+.kanban-board-title {
+  text-align: center;
+  color: #1976d2;
+  letter-spacing: 2px;
+  margin: 32px 0 24px 0;
+}
+.kanban-board-input-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.kanban-board-input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #b0bec5;
+  width: 260px;
+  font-size: 16px;
+}
+.kanban-board-add-btn {
+  margin-left: 12px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #b0bec5;
+}
+.kanban-columns-row {
+  flex: 1;
+  display: flex;
+  gap: 32px;
+  width: 100vw;
+  height: 100%;
+  align-items: stretch;
+  justify-content: center;
+}
